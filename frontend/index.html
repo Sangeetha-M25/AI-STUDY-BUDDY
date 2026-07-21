@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Study Buddy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 AI Study Buddy</h1>
+    <p>Generate AI-powered study notes, MCQs, and interview questions.</p>
+
+    <input 
+        type="text" 
+        id="topic" 
+        placeholder="Enter your topic (Example: Python, AWS, AI)"
+    >
+
+    <select id="mode">
+        <option value="notes">Study Notes</option>
+        <option value="mcq">MCQ Questions</option>
+        <option value="interview">Interview Questions</option>
+    </select>
+
+    <button onclick="generateContent()">
+        Generate
+    </button>
+
+
+    <div id="result">
+        Your AI response will appear here...
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
